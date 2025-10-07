@@ -1,0 +1,45 @@
+/* style.css */
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans+Caption&display=swap");
+html,
+body {
+  height: 100%;
+}
+body {
+  direction: rtl;
+  font-family: "PT Sans Caption", sans-serif;
+  background: linear-gradient(180deg, #f8fafc, #ffffff);
+}
+.card {
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(20, 20, 50, 0.06);
+  max-width: 420px;
+  width: 100%;
+  transition: box-shadow 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+#tasbeeh-card {
+  background: #ffffff;
+}
+#count {
+  font-weight: 700;
+  font-size: 2.6rem;
+}
+#tapButton {
+  font-size: 1.05rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+}
+.pulse {
+  transform: scale(0.98);
+  transition: transform 0.12s ease;
+}
+
+@media (max-width: 420px) {
+  #count {
+    font-size: 2.1rem;
+  }
+  #tapButton {
+    font-size: 1rem;
+  }
+}
